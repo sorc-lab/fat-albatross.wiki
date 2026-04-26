@@ -16,6 +16,9 @@ NOTE: CD-ROM drive is the ONLY boot option I have other than HDD. The CD-ROM dri
 https://cdimage.debian.org/cdimage/archive/12.12.0/i386/iso-cd/
 `debian-12.12.0-i386-netinst.iso`
 
+## Burning ISO for Legacy i686
+(Windows 10) `R-click` .iso and select `Burn disc image`. **Set the lowest speed possible (e.g., 4x)**
+
 
 # Hardware Spec
 
