@@ -27,7 +27,7 @@ This hardware requires the following to get a working OS installed.
 It was required to install a 3rd party boot manager to add USB boot device option from the Windows XP boot screen:
 https://www.plop.at/en/bootmanager/download.html
 
-Once downloaded, it had to be manually transfered via USB stick with the .zip over to the USMC-TOSHIBA. Once unzipped, there was a .bat file that was executed to install the boot manager: `InstallToBootMenu.bat`
+Once downloaded, it had to be manually transferred via USB stick with the .zip over to the USMC-TOSHIBA. Once unzipped, there was a .bat file that was executed to install the boot manager: `InstallToBootMenu.bat`
 
 ## Flash Debian ISO to USB
 Even after adding USB as a boot option, the USB CD-ROM device was still not able to install the Debian boot loader onto disc. CD-ROM just wasn't an option.
