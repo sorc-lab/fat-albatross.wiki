@@ -42,6 +42,9 @@ Finally, with USB boot option added, it was able to install Debian via USB stick
 
 ## Installation Options
 LVM with `/home`, `/var`, and `/tmp` partitions. Only went with essential packages and SSH, but did not choose desktop or GNOME related stuff.
+Just about every useful base Linux command is unrecognized if logged in as regular user. It is assumed with this bare bones install that root user will be operating the machine exclusively. Initiate root user via logging in as root, or `su -`.
+
+(!) NOTE: After install, only `root` user can do anything useful until other users are setup to execute commands.
 
 # Hardware Spec
 
