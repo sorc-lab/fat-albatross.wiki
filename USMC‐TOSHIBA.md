@@ -45,6 +45,7 @@ LVM with `/home`, `/var`, and `/tmp` partitions. Only went with essential packag
 Just about every useful base Linux command is unrecognized if logged in as regular user. It is assumed with this bare bones install that root user will be operating the machine exclusively. Initiate root user via logging in as root, or `su -`.
 
 (!) NOTE: After install, only `root` user can do anything useful until other users are setup to execute commands.
+(!) NOTE: If installed with SSH, you can login as regular user and issue `su -` to enter `root` user shell.
 
 # Hardware Spec
 
