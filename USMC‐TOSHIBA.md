@@ -40,6 +40,9 @@ https://cdimage.debian.org/cdimage/archive/12.12.0/i386/iso-cd/
 Flashing a bootable USB stick is straight forward enough once Rufus is installed on a Windows machine.
 Finally, with USB boot option added, it was able to install Debian via USB stick.
 
+## Installation Options
+LVM with `/home`, `/var`, and `/tmp` partitions. Only went with essential packages and SSH, but did not choose desktop or GNOME related stuff.
+
 # Hardware Spec
 
 # Performance Benchmarks
